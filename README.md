@@ -1,6 +1,6 @@
 # Ali Nobahari
 
-### Lead / Principal Data Analytics Engineer
+### Data Analytics Chapter Lead
 
 Portfolio site for [alinobahari7661.github.io/portfolio](https://alinobahari7661.github.io/portfolio/).
 
